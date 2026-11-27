@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ lib, pkgs, ... }:
 {
   imports = [
     ./packages/hyprland.nix
@@ -125,7 +125,7 @@
     pkg-config
     audacity
     gimp
-    aseprite
+    # aseprite
     yt-dlp
     yt-dlg
     mesa-demos
@@ -147,6 +147,11 @@
     tree-sitter
     gzdoom
     cdecl
+    ed
+    (import ./packages/fred.nix { inherit lib pkgs; })
+    amneziawg-tools
+    amneziawg-go
+    ultimate-doom-builder
   ];
 
   fonts.fontconfig.enable = true;

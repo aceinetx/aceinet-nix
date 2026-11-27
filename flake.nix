@@ -56,6 +56,14 @@
       url = "github:aceinetx/intel-one-mono-nerd-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    movcc = {
+      url = "github:aceinetx/movcc-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    llvm-cbe = {
+      url = "github:aceinetx/llvm-cbe-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     happ-nixos.url = "github:aceinetx/happ-nixos";
     home-manager = {
       url = "github:nix-community/home-manager/release-26.05";
@@ -92,6 +100,8 @@
       ish,
       jacket,
       intel-one-mono-nerd-nix,
+      movcc,
+      llvm-cbe,
       happ-nixos,
       home-manager,
       zapret-discord-youtube,
@@ -182,6 +192,8 @@
                 drop
                 ish
                 jacket
+                movcc
+                llvm-cbe
                 nix-auth
                 neovim-nightly-overlay
               ];
